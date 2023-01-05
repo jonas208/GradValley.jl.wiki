@@ -22,7 +22,7 @@ Because no stable release was published yet, this package is not accessible thro
 
 # First steps
 Make sure all the files from the src directory are in one folder, than you can import GradValley.jl:
-```
+```julia
 include("GradValley.jl")
 using .GradValley
 using .GradValley.gv_layers # gv_layers contains all the building blocks for neuronal networks
