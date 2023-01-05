@@ -1,8 +1,9 @@
+### ATTENTION, IMPORTANT INFORMATION: THIS WIKI IS CURRENTLY UNDER CONSTRUCTION, IT IS NOT READY FOR USE YET!
 Welcome to the GradValley.jl wiki!
 
-This Wiki provides a documentation for the GradValley.jl software package.
+GradValley.jl is a new lightweight module for deep learning in 100% Julia. It is completely independent from other machine learning packages like NNlib, Flux or NNPack. It is based on Julia's standard array type and needs no additional tensor type. To get started, see Installation and first steps. See models or the Tutorials page for examples.
 
-### ATTENTION, IMPORTANT INFORMATION: THIS WIKI IS CURRENTLY UNDER CONSTRUCTION, IT IS NOT READY FOR USE YET!
+This Wiki provides a documentation for the GradValley.jl software package. Further Tutorials can be also found here.
 
 # About
 A while ago I started looking into machine learning. The topic fascinated me from the beginning, so I wanted to gain a deeper understanding of the way such models work. In my opinion, the best way to do this is to write your own small software package for machine learning and not just blindly use one of the big, established frameworks such as PyTorch or TensorFlow. The Julia programming language was my choice because of its popularity in academia and its very good performance compared to pure Python, which is after all very popular in the world of artificial intelligence.
