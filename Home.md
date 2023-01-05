@@ -5,6 +5,16 @@ This Wiki provides a documentation for the GradValley.jl software package.
 ATTENTION, IMPORTANT INFORMATION: THIS WIKI IS CURRENTLY UNDER CONSTRUCTION, IT IS NOT READY FOR USE YET!
 
 # About
+A while ago I started looking into machine learning. The topic fascinated me from the beginning, so I wanted to gain a deeper understanding of the way such models work. In my opinion, the best way to do this is to write your own small software package for machine learning and not just blindly use one of the big, established frameworks such as PyTorch or TensorFlow. The Julia programming language was my choice because of its popularity in academia and its very good performance compared to pure Python, which is after all very popular in the world of artificial intelligence.
+The product of this work is this module called GradValley.jl with which various current neural networks (e.g. CNNs) can be implemented easily and intuitively.
+
+### Array structure convention:
+The order used in GradValley for processing images (or similar data) is NCHW, where N is the batch dimension, C is the channel dimension, H is the vertical and W is the horizontal size of the image. In this regard, GradValley differs from some other deep learning packages in Julia and is similar to PyTorch instead. This makes the migration of pre-trained models from PyTorch or from the Python world in general to GradValley much easier.
+
+### Explanation of the name "GradValley":
+
+
+#### Info: Due to the relatively early development status of this software, no GPU support is currently offered.
 
 # Installation
 
