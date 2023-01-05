@@ -21,5 +21,12 @@ When optimizing the weights of a machine learning model, an attempt is always ma
 Because no stable release was published yet, this package is not accessible through Julia's package manager yet. For use just download the repository and copy the source files in the src directory in your desired folder and use the ```include``` function to make the module accessible in your file. See First Steps for further information.
 
 # First steps
+Make sure all the files from the src directory are in one folder, than you can import GradValley.jl:
+```
+include("GradValley.jl")
+using .GradValley
+using .GradValley.gv_layers # gv_layers contains all the building blocks for neuronal networks
+using .GradValley.gv_optimization # gv_optimization contains loss functions and optimization algorithems 
+```
 
 # Structure
