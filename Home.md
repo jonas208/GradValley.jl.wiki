@@ -18,7 +18,7 @@ When optimizing the weights of a machine learning model, an attempt is always ma
 ### Info: Due to the relatively early development status of this software, no GPU support is currently offered.
 
 # Installation
-Because no stable release was published yet, this package is not accessible through Julia's package manager yet. For use just download the repository and put the source files in the src directory in your desired folder and use the include function to make the module accessible in your file. See First Steps for further information.
+Because no stable release was published yet, this package is not accessible through Julia's package manager yet. For use just download the repository and copy the source files in the src directory in your desired folder and use the ```include``` function to make the module accessible in your file. See First Steps for further information.
 
 # First steps
 
