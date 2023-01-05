@@ -14,7 +14,7 @@ The order used in GradValley for processing images (or similar data) is NCHW, wh
 ### Explanation of the name "GradValley":
 When optimizing the weights of a machine learning model, an attempt is always made to find the best possible error minimum. The derivatives, i.e. the gradients, of the error function in relation to the weights are required for this. So the goal is of find the "valley" of the error using the gradients ("grad" stands for gradient). That's why it's called GradValley.
 
-#### Info: Due to the relatively early development status of this software, no GPU support is currently offered.
+### Info: Due to the relatively early development status of this software, no GPU support is currently offered.
 
 # Installation
 
