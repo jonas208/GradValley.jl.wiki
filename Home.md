@@ -1,7 +1,7 @@
 ### ATTENTION, IMPORTANT INFORMATION: THIS WIKI IS CURRENTLY UNDER CONSTRUCTION, IT IS NOT READY FOR USE YET!
 Welcome to the GradValley.jl wiki!
 
-GradValley.jl is a new lightweight module for deep learning in 100% Julia. It is completely independent from other machine learning packages like NNlib, Flux or NNPack. It is based on Julia's standard array type and needs no additional tensor type. To get started, see Installation and first steps. See models or the Tutorials page for examples.
+GradValley.jl is a new lightweight module for deep learning in 100% Julia. It is completely independent from other machine learning packages like NNlib, Flux or NNPack. It is based on Julia's standard array type and needs no additional tensor type. To get started, see Installation and First steps. See models or the Tutorials page for examples.
 
 This Wiki provides a documentation for the GradValley.jl software package. Further Tutorials can be also found here.
 
