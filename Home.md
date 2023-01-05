@@ -10,4 +10,4 @@ ATTENTION, IMPORTANT INFORMATION: THIS WIKI IS CURRENTLY UNDER CONSTRUCTION, IT 
 
 # First steps
 
-# Structure
+# Structure of package and documentation
