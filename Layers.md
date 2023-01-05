@@ -2,10 +2,10 @@ The GradValley.gv_layers module provides various building blocks and their funct
 
 ## Conv
 
-# forward()
-# backward()
+### forward()
+### backward()
 
 ## DepthwiseConv
 
-# forward()
-# backward()
+### forward()
+### backward()
