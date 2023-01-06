@@ -1,4 +1,3 @@
-### ATTENTION, IMPORTANT INFORMATION: THIS WIKI IS CURRENTLY UNDER CONSTRUCTION, IT IS NOT READY FOR USE YET!
 Welcome to the GradValley.jl wiki!
 
 - See the [README.md](https://github.com/jonas208/GradValley.jl/blob/main/README.md) file for first information.
